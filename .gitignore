@@ -1,0 +1,19 @@
+# Secrets / personal files
+secret.txt
+*.env
+
+# .NET build output
+bin/
+obj/
+
+# Visual Studio personal settings
+.vs/
+*.user
+*.suo
+
+# NuGet and npm packages
+packages/
+node_modules/
+
+# Logs
+*.log
